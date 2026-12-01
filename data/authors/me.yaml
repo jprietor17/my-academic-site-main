@@ -18,11 +18,10 @@ postnominals:
 status:
   icon: "📖"
 
-role: Assistant Professor of Electrical Engineering, KFUPM
+role: Electrical Engineering Researcher | Flexible Electronics, Advanced Fabrication & Wearable Systems.
 
 bio: |
-  I am an Assistant Professor of Electrical Engineering at King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia, where I conduct research at the intersection of micro- and nanofabrication, flexible electronics, and intelligent electronic systems. My work aims to translate advances in semiconductor manufacturing into mechanically compliant electronic technologies for wearable sensing, self-powered systems, and next-generation electronic devices. Current research spans flexible and stretchable electronics, thermoelectric energy harvesting, MEMS, advanced fabrication processes, and AI-assisted electronic design, with a strong emphasis on bridging fundamental research and real-world engineering applications.
-  My research has resulted in 37 peer-reviewed journal publications, 4 granted U.S. patents, more than 2,000 citations (Google Scholar), an h-index of 24, and multiple funded research projects through collaborations with leading academic partners.
+  I am an electrical engineering researcher and educator with 11 years of experience in research-led teaching, student supervision, and academic service. I was formerly an Assistant Professor of Electrical Engineering at King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia. My research brings together micro- and nanofabrication, flexible and stretchable electronics, thermoelectric energy harvesting, and AI-assisted electronic design. I focus on turning advances in semiconductor manufacturing into practical technologies for wearable sensing, self-powered systems, and next-generation devices. My work has led to 37 journal publications, four granted U.S. patents, more than 2,100 Google Scholar citations, and an h-index of 24. I have also contributed to funded research projects with academic collaborators. I’m now exploring opportunities to apply my research, engineering, and mentoring experience to real-world challenges.
 organizations:
   - name: King Fahd University of Petroleum and Minerals
     url: https://www.kfupm.edu.sa
@@ -31,10 +30,10 @@ organizations:
 
 interests:
   - Flexible & Stretchable Electronics
-  - Wearable Electronics
+  - Wearable Sensing Systems
   - Thermoelectric Energy Harvesting
-  - Micro- and Nanofabrication
-  - MEMS & Semiconductor Manufacturing
+  - Micro-Nanofabrication & Advanced Semiconductor Manufacturing
+  - Microelectromechanical Systems (MEMS)
   - Origami/Kirigami-inspired Electronics
   - PCB Design Automation
   - AI for Electronic Design
@@ -71,12 +70,14 @@ experience:
   - role: Assistant Professor
     org: King Fahd University of Petroleum and Minerals (KFUPM)
     start: 2015-09-01
+    end: 2026-08-31
     summary: |
       Conduct research in flexible electronics, wearable sensing systems, thermoelectric energy harvesting, and dust mitigation technologies. Teach undergraduate and graduate courses in electronics, semiconductor devices, microfabrication, and digital design. Supervise graduate and undergraduate research while contributing to curriculum development, ABET accreditation, faculty recruitment, and graduate admissions.
 
   - role: Research Scholar
     org: Interdisciplinary Research Center for Advanced Materials, KFUPM
     start: 2021-05-01
+    end: 2026-08-31
     summary: |
       Principal Investigator of funded research projects on wearable thermoelectric generators and advanced dust mitigation technologies.
 
