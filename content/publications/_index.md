@@ -256,28 +256,42 @@ banner:
 
 ---
 
-## Patents & Dissertations
+## US Patents & Patents Applications
+
+### 2017
+
+- **J. P. Rojas** and M. M. Hussain, *Flexible and foldable paper-substrate thermoelectric generator (teg)*. *US Published Patent Application US20170244019A1* (2017).  
+  🔗 [Patent](https://patents.google.com/patent/US9515245B2/en)
+
 
 ### 2016
 
-- M. M. Hussain, H. M. Fahad, and **J. P. Rojas**, *Apparatus, system, and method for on-chip thermoelectricity generation*. *US Patent 9,515,245* (2016).  
+- M. M. Hussain, H. M. Fahad, and **J. P. Rojas**, *Apparatus, system, and method for on-chip thermoelectricity generation*. *US Patent US9515245B2* (2016).  
   🔗 [Patent](https://patents.google.com/patent/US9515245B2/en)
 
 
 ### 2015
 
-- M. M. Hussain, H. M. Fahad, C. E. Smith, and **J. P. Rojas**, *Cylindrical-shaped nanotube field effect transistor*. *US Patent 9,224,813* (2015).  
+- M. M. Hussain and **J. P. Rojas**, *Integrated circuit manufacturing for low-profile and flexible devices
+.* *US Patent US9209083B2* (2015).
+  🔗 [Patent](https://patents.google.com/patent/US9209083B2/en)
+
+- M. M. Hussain, H. M. Fahad, C. E. Smith, and **J. P. Rojas**, *Cylindrical-shaped nanotube field effect transistor*. *US Patent US9224813B2* (2015).  
   🔗 [Patent](https://patents.google.com/patent/US9224813B2/en)
 
 
 ### 2014
 
-- M. M. Hussain and **J. P. Rojas**, *Method for producing mechanically flexible silicon substrate*. *US Patent App. 14/238,526* (2014).  
-  🔗 [Patent](https://patents.google.com/patent/US20140238526A1/en)
+- M. M. Hussain and **J. P. Rojas**, *Method for producing mechanically flexible silicon substrate*. *US Patent US9520293B2* (2014).  
+  🔗 [Patent](https://patents.google.com/patent/US9520293B2/en)
 
+
+## PhD Dissertation
 
 ### 2010
 
-- **J. P. Rojas**, *Advanced Nanofabrication Process Development for Self-Powered System-on-Chip*. *PhD Dissertation*, King Abdullah University of Science and Technology (KAUST) (2010).  
-  🔗 [Link](https://hdl.handle.net/10754/10754)
+- **J. P. Rojas**, *Towards Flexible Self-Powered Micro-scale Integrated Systems*. *PhD Dissertation*, King Abdullah University of Science and Technology (KAUST) (2010).  
+Academic advisor: Prof. Muhammad M. Hussain, KAUST.
+External PhD committee member: Prof. John Rogers, UIUC, USA.
+  🔗 [Link](https://repository.kaust.edu.sa/items/9ef81805-b9e7-4d5e-aa79-12c6bab72caf)
 ---
