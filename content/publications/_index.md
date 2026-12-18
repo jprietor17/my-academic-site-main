@@ -286,12 +286,15 @@ banner:
   🔗 [Patent](https://patents.google.com/patent/US9520293B2/en)
 
 
+---
+
 ## PhD Dissertation
 
-### 2010
+### 2014
 
 - **J. P. Rojas**, *Towards Flexible Self-Powered Micro-scale Integrated Systems*. *PhD Dissertation*, King Abdullah University of Science and Technology (KAUST) (2010).  
   🔗 [Link](https://repository.kaust.edu.sa/items/9ef81805-b9e7-4d5e-aa79-12c6bab72caf)
 - Academic advisor: Prof. Muhammad M. Hussain, KAUST.
 - External PhD committee member: Prof. John Rogers, UIUC, USA.
+
 ---
